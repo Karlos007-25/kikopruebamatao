@@ -8,6 +8,11 @@ public class TarifaPremium extends Tarifa {
 
     @Override
     public double precioCuota(int meses) {
-        return meses * getPrecioMes() + MATRICULA;
+        double precio = meses * getPrecioMes();
+        if (meses >= 12 {
+            precio = precio * 0.9;
+        }
+        return precio;
     }
+
 }
